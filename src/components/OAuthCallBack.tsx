@@ -7,8 +7,8 @@ export default function OAuthCallback() {
 
     useEffect(() => {
         console.log("OAuthCallBack - callback recebido e usuário logado")
-        navigate("/", { replace: true });
         setUsuarioLogadoTrue()
+        window.location.href = "/"
     }, [navigate]);
 
     return <p>Autenticando usuário...</p>;
