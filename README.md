@@ -4,6 +4,18 @@ Interface web do Sistema de Pedidos, criada como projeto de estudos e portfólio
 
 Este projeto consome a [Sistema de Pedidos API](https://github.com/carloseduardoscc/Sistema_Pedidos_JPA), responsável pelas regras de negócio, autenticação e persistência dos dados.
 
+<table align="center">
+  <tr>
+    <td><img width="612" height="410" alt="Screenshot 2026-12-10 154843" src="https://github.com/user-attachments/assets/95e99195-727c-4219-bcd3-8f0a126a738d" /></td>
+    <td><img width="575" height="426" alt="Screenshot 2026-12-10 154852" src="https://github.com/user-attachments/assets/daa23aca-4307-4c39-98f2-677fb9781fce" /></td>
+  </tr>
+  <tr>
+    <td><img width="666" height="433" alt="Screenshot 2026-12-10 154931" src="https://github.com/user-attachments/assets/64d6056d-1b6f-43a7-8218-1f18b4b78b10" /></td>
+    <td><img width="469" height="425" alt="Screenshot 2026-12-10 154947" src="https://github.com/user-attachments/assets/1e85da5e-41c8-4a0e-ab13-07d5461724a7" /></td>
+  </tr>
+</table>
+
+
 ## Funcionalidades
 
 - Catálogo público de produtos com busca e paginação.
